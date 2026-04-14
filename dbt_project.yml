@@ -11,11 +11,6 @@ clean-targets:
   - "target"
   - "dbt_packages"
 
-seeds:
-  # Builds seeds into '<your_schema_name>_raw'
-  airbnb_lisbon:
-    +schema: raw
-
 models:
   airbnb_lisbon:
     +static_analysis: strict

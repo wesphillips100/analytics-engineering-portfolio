@@ -1,0 +1,218 @@
+version: 2
+
+sources:
+  - name: raw
+    database: airbnb_lisbon
+    schema: raw
+    tables:
+      - name: raw_calendar
+        columns:
+          - name: listing_id
+            data_type: number
+          - name: date
+            data_type: varchar
+          - name: available
+            data_type: varchar
+          - name: price
+            data_type: float
+          - name: adjusted_price
+            data_type: float
+          - name: minimum_nights
+            data_type: number
+          - name: maximum_nights
+            data_type: number
+
+      - name: raw_listings
+        columns:
+          - name: id
+            data_type: number
+          - name: listing_url
+            data_type: varchar
+          - name: scrape_id
+            data_type: number
+          - name: last_scraped
+            data_type: varchar
+          - name: source
+            data_type: varchar
+          - name: name
+            data_type: varchar
+          - name: description
+            data_type: varchar
+          - name: neighborhood_overview
+            data_type: float
+          - name: picture_url
+            data_type: varchar
+          - name: host_id
+            data_type: number
+          - name: host_url
+            data_type: varchar
+          - name: host_profile_id
+            data_type: number
+          - name: host_profile_url
+            data_type: varchar
+          - name: host_name
+            data_type: varchar
+          - name: host_since
+            data_type: float
+          - name: hosts_time_as_user_years
+            data_type: number
+          - name: hosts_time_as_user_months
+            data_type: number
+          - name: hosts_time_as_host_years
+            data_type: number
+          - name: hosts_time_as_host_months
+            data_type: number
+          - name: host_location
+            data_type: varchar
+          - name: host_about
+            data_type: varchar
+          - name: host_response_time
+            data_type: float
+          - name: host_response_rate
+            data_type: float
+          - name: host_acceptance_rate
+            data_type: float
+          - name: host_is_superhost
+            data_type: varchar
+          - name: host_thumbnail_url
+            data_type: float
+          - name: host_picture_url
+            data_type: varchar
+          - name: host_neighbourhood
+            data_type: float
+          - name: host_listings_count
+            data_type: number
+          - name: host_total_listings_count
+            data_type: float
+          - name: host_verifications
+            data_type: varchar
+          - name: host_has_profile_pic
+            data_type: varchar
+          - name: host_identity_verified
+            data_type: varchar
+          - name: neighbourhood
+            data_type: float
+          - name: neighbourhood_cleansed
+            data_type: varchar
+          - name: neighbourhood_group_cleansed
+            data_type: varchar
+          - name: latitude
+            data_type: float
+          - name: longitude
+            data_type: float
+          - name: property_type
+            data_type: varchar
+          - name: room_type
+            data_type: varchar
+          - name: accommodates
+            data_type: number
+          - name: bathrooms
+            data_type: float
+          - name: bathrooms_text
+            data_type: varchar
+          - name: bedrooms
+            data_type: float
+          - name: beds
+            data_type: float
+          - name: amenities
+            data_type: varchar
+          - name: price
+            data_type: float
+          - name: minimum_nights
+            data_type: float
+          - name: maximum_nights
+            data_type: float
+          - name: minimum_minimum_nights
+            data_type: float
+          - name: maximum_minimum_nights
+            data_type: float
+          - name: minimum_maximum_nights
+            data_type: float
+          - name: maximum_maximum_nights
+            data_type: float
+          - name: minimum_nights_avg_ntm
+            data_type: float
+          - name: maximum_nights_avg_ntm
+            data_type: float
+          - name: calendar_updated
+            data_type: float
+          - name: has_availability
+            data_type: varchar
+          - name: availability_30
+            data_type: number
+          - name: availability_60
+            data_type: number
+          - name: availability_90
+            data_type: number
+          - name: availability_365
+            data_type: number
+          - name: calendar_last_scraped
+            data_type: varchar
+          - name: number_of_reviews
+            data_type: number
+          - name: number_of_reviews_ltm
+            data_type: number
+          - name: number_of_reviews_l30d
+            data_type: number
+          - name: availability_eoy
+            data_type: number
+          - name: number_of_reviews_ly
+            data_type: number
+          - name: estimated_occupancy_l365d
+            data_type: number
+          - name: estimated_revenue_l365d
+            data_type: float
+          - name: first_review
+            data_type: varchar
+          - name: last_review
+            data_type: varchar
+          - name: review_scores_rating
+            data_type: float
+          - name: review_scores_accuracy
+            data_type: float
+          - name: review_scores_cleanliness
+            data_type: float
+          - name: review_scores_checkin
+            data_type: float
+          - name: review_scores_communication
+            data_type: float
+          - name: review_scores_location
+            data_type: float
+          - name: review_scores_value
+            data_type: float
+          - name: license
+            data_type: varchar
+          - name: instant_bookable
+            data_type: float
+          - name: calculated_host_listings_count
+            data_type: number
+          - name: calculated_host_listings_count_entire_homes
+            data_type: number
+          - name: calculated_host_listings_count_private_rooms
+            data_type: number
+          - name: calculated_host_listings_count_shared_rooms
+            data_type: number
+          - name: reviews_per_month
+            data_type: float
+
+      - name: raw_neighbourhoods
+        columns:
+          - name: neighbourhood_group
+            data_type: varchar
+          - name: neighbourhood
+            data_type: varchar
+
+      - name: raw_reviews
+        columns:
+          - name: listing_id
+            data_type: number
+          - name: id
+            data_type: number
+          - name: date
+            data_type: varchar
+          - name: reviewer_id
+            data_type: number
+          - name: reviewer_name
+            data_type: varchar
+          - name: comments
+            data_type: varchar

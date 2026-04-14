@@ -5,3 +5,4 @@ target/
 .env
 profiles.yml
 .user.yml
+scripts/load_raw_data.py
