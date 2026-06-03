@@ -24,7 +24,7 @@ sources:
 
       - name: raw_listings
         columns:
-          - name: id
+          - name: ID
             data_type: number
           - name: listing_url
             data_type: varchar
